@@ -20,7 +20,7 @@
 ##2) Get familiar with the Object library in Xcode
 ##3) Follow tutorials online as needed for help
 
-#Example: Adding button to screen:
+##Example: Adding button to screen:
 
 ##1)In order to add a button to current screen that prints to screen, go to viewController.swift and create a new button by typing: let button = UIButton().
 ##2)Then add an action to the button by typing: button.addTarget(self,action: "printAction",forControlEvents: .TouchUpInside)
