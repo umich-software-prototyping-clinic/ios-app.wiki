@@ -2,10 +2,10 @@
 
 #LIST OF TOOLS NEEDED
 
-##Development Tools: Xcode (Swift)
-##Github for version control (install github for mac -> GUI) 
-##Parse API: for backend
-##Wireframe to show different screens and make the UI component more clear
+##1)Development Tools: Xcode (Swift)
+##2)Github for version control (install github for mac -> GUI) 
+##3)Parse API: for backend
+##4)Wireframe to show different screens and make the UI component more clear
 
 # INSTRUCTIONS TO CLONE/OPEN CODE
 
@@ -22,13 +22,14 @@
 
 #Example: Adding button to screen:
 
-##In order to add a button to current screen that prints to screen, go to viewController.swift and create a new button by typing: let button = UIButton().
-##Then add an action to the button by typing: button.addTarget(self,action: "printAction",forControlEvents: .TouchUpInside)
+##1)In order to add a button to current screen that prints to screen, go to viewController.swift and create a new button by typing: let button = UIButton().
+##2)Then add an action to the button by typing: button.addTarget(self,action: "printAction",forControlEvents: .TouchUpInside)
 ##The printAction function is a function you will write that will print something to the screen.
 
 
 ##Test the application locally by clicking on all the buttons and making sure that all the sign ups and local buttons work well.
 
+#--------#
 
 ##The application in this repository is an example CRUD application
 
