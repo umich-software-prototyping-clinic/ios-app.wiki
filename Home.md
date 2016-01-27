@@ -13,7 +13,7 @@
 ##1) Download this project or clone it using git clone <clone-link> <local name> on the command line
 ##2) Download cocoapods to install pod files through this link https://cocoapods.org/
 ##3) After following the above steps install the podfiles by doing pod install on command line
-##4) Open project by going into git directory that you cloned in step 1 and clicking the "iOS app.xcworkspace" file
+##4) Open project that you cloned in step 1 by clicking the "iOS app.xcworkspace" file in the project directory
 
 #TUTORIAL/START DEVELOPING
 
