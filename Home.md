@@ -4,7 +4,7 @@
 
 ##1)Development Tools: Xcode (Swift)
 ##2)Github for version control (install github for mac -> GUI) 
-##3)Parse API: for backend
+##3)Parse API for backend
 ##4)Wireframe to show different screens and make the UI component more clear
 
 # INSTRUCTIONS TO CLONE/OPEN CODE
@@ -12,7 +12,7 @@
 ##1) Download this project or clone it using git clone <clone-link> <local name> on the command line
 ##2) Download cocoapods to install pod files through this link https://cocoapods.org/
 ##3) After following the above steps install the podfiles by doing pod install on command line
-##4) Open project by clicking "workspace" file
+##4) Open project by going into git directory that you cloned in step 1 and clicking the "iOS app.xcworkspace" file
 
 #TUTORIAL/START DEVELOPING
 
