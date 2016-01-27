@@ -7,7 +7,7 @@
 
 ##After following the above steps install the podfiles by doing pod install 
 
-**##The application in this repository is an example CRUD application**
+##The application in this repository is an example CRUD application
 
 ##All the code was done programmatically to help the developer get a sense of swift. 
 
