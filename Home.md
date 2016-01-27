@@ -1,7 +1,7 @@
 # Welcome to the iOS wiki!
 ## This is a template app for entrepreneurs building MVPs for iOS apps.
 
-##first download this project or clone it using git clone <clone-link> <local name>
+##First download this project or clone it using git clone <clone-link> <local name>
 
 ##Next download cocaopods to install pod files through this link https://cocoapods.org/
 
