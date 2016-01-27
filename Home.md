@@ -22,11 +22,11 @@ Update: update or edit existing entries in application
 Delete: delete or deactivate existing entries
 
 
-#Start developing:
-#Get familiar with the different Object library in Xcode
-#In order to add a button to current screen that prints to screen, go to viewController.swift and create a new button by typing: let button = UIButton().
-#Then add an action to the button by typing: button.addTarget(self,action: "printAction",forControlEvents: .TouchUpInside)
-#The printAction function is a function you will write that will print something to the screen.
+Start developing:
+Get familiar with the different Object library in Xcode
+In order to add a button to current screen that prints to screen, go to viewController.swift and create a new button by typing: let button = UIButton().
+Then add an action to the button by typing: button.addTarget(self,action: "printAction",forControlEvents: .TouchUpInside)
+The printAction function is a function you will write that will print something to the screen.
 
 #wireframe to show application screens
 
