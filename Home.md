@@ -1,11 +1,34 @@
 # Welcome to the iOS wiki!
-## This is a template app for entrepreneurs building MVPs for iOS apps.
 
-##First download this project or clone it using git clone <clone-link> <local name>
+#LIST OF TOOLS NEEDED
 
-##Next download cocaopods to install pod files through this link https://cocoapods.org/
+#Development Tools: Xcode (Swift)
+#Github for version control (install github for mac -> GUI) 
+#Parse API: for backend
+#Wireframe to show different screens and make the UI component more clear
 
-##After following the above steps install the podfiles by doing pod install 
+# INSTRUCTIONS TO CLONE/OPEN CODE
+
+##1) Download this project or clone it using git clone <clone-link> <local name> on the command line
+##2) Download cocoapods to install pod files through this link https://cocoapods.org/
+##3) After following the above steps install the podfiles by doing pod install on command line
+##4) Open project by clicking "workspace" file
+
+#TUTORIAL/START DEVELOPING
+
+#1) Get familiar with Swift, the language that we have used to develop the iOS application
+#2) Get familiar with the Object library in Xcode
+#3) Follow tutorials online as needed for help
+
+#Example: Adding button to screen:
+
+#In order to add a button to current screen that prints to screen, go to viewController.swift and create a new button by typing: let button = UIButton().
+#Then add an action to the button by typing: button.addTarget(self,action: "printAction",forControlEvents: .TouchUpInside)
+#The printAction function is a function you will write that will print something to the screen.
+
+
+##Test the application locally by clicking on all the buttons and making sure that all the sign ups and local buttons work well.
+
 
 ##The application in this repository is an example CRUD application
 
@@ -13,27 +36,8 @@
 
 # **CRUD stands for - Create, Retrieve, Update And Delete.**
 
-Create: create or add new entries in application
-
-Read: read, retrieve, search, or view existing entries in application
-
-Update: update or edit existing entries in application
-
-Delete: delete or deactivate existing entries
-
-
-Start developing:
-Get familiar with the different Object library in Xcode
-In order to add a button to current screen that prints to screen, go to viewController.swift and create a new button by typing: let button = UIButton().
-Then add an action to the button by typing: button.addTarget(self,action: "printAction",forControlEvents: .TouchUpInside)
-The printAction function is a function you will write that will print something to the screen.
-
-#Wireframe to show application screens
-
-#Dev Tools:
-#Xcode, (Swift)
-#Github for repository for version control
-#Parse: for backend
-
-##Test the application locally by clicking on all the buttons and making sure that all the sign ups and local buttons work well.
+#Create: create or add new entries in application
+#Read: read, retrieve, search, or view existing entries in application
+#Update: update or edit existing entries in application
+#Delete: delete or deactivate existing entries
 
