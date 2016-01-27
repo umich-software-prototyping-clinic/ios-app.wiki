@@ -28,7 +28,7 @@ In order to add a button to current screen that prints to screen, go to viewCont
 Then add an action to the button by typing: button.addTarget(self,action: "printAction",forControlEvents: .TouchUpInside)
 The printAction function is a function you will write that will print something to the screen.
 
-#wireframe to show application screens
+#Wireframe to show application screens
 
 #Dev Tools:
 #Xcode, (Swift)
