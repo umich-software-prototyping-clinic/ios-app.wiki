@@ -7,9 +7,9 @@
 
 **Example: Adding button to screen:**
 
-1) In order to add a button to current screen that prints to screen, go to viewController.swift and create a new button by typing: let button = UIButton().
+1. In order to add a button to current screen that prints to screen, go to viewController.swift and create a new button by typing: let button = UIButton().
 
-2) Then add an action to the button by typing: button.addTarget(self,action: "printAction",forControlEvents: .TouchUpInside)
+2. Then add an action to the button by typing: button.addTarget(self,action: "printAction",forControlEvents: .TouchUpInside)
 
 
 The printAction function is a function you will write that will print something to the screen.
