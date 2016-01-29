@@ -1,4 +1,4 @@
-# ## **INSTRUCTIONS TO CLONE/OPEN CODE**
+**# INSTRUCTIONS TO CLONE/OPEN CODE**
 ## **1) Download this project or clone it using git clone on the command line**
 
 ## **2) Download cocoapods to install pod files through this link https://cocoapods.org/**
