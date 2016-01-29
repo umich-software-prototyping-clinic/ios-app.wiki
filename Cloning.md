@@ -2,7 +2,7 @@
 
 **A.1) The first option is to download the project:**
 
-1. Go back to the repo in which the project is present or open it in a new tab
+1. Go back to the repository in Github in which the project is present or open it in a new tab
 
 2. On the right just above the project files, there is an option that reads "Download ZIP"
 
