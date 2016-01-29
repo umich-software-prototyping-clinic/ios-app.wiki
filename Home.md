@@ -1,20 +1,6 @@
 # Welcome to the iOS wiki!
 ##Created by: Yeshwanth Devabaktuni, Waleed Khan, Paramveer Singh
 
-#LIST OF TOOLS NEEDED
-
-##1) Development Tools: Xcode (Swift)
-##2) Github for version control (install github for mac -> GUI) 
-##3) Parse API for backend
-##4) Wireframe to show different screens and make the UI component more clear
-
-# INSTRUCTIONS TO CLONE/OPEN CODE
-
-##1) Download this project or clone it using git clone <clone-link> <local name> on the command line
-##2) Download cocoapods to install pod files through this link https://cocoapods.org/
-##3) After following the above steps install the podfiles by doing pod install on command line
-##4) Open project that you cloned in step 1 by clicking the "iOS app.xcworkspace" file in the project directory
-
 #TUTORIAL/START DEVELOPING
 
 ##1) Get familiar with Swift, the language that we have used to develop the iOS application
@@ -27,14 +13,11 @@
 ##2)Then add an action to the button by typing: button.addTarget(self,action: "printAction",forControlEvents: .TouchUpInside)
 ##The printAction function is a function you will write that will print something to the screen.
 
-
 ##Test the application locally by clicking on all the buttons and making sure that all the sign ups and local buttons work well.
 
 #--------#
 
 ##The application in this repository is an example CRUD application
-
-##All the code was done programmatically to help the developer get a sense of swift. 
 
 # **CRUD stands for - Create, Retrieve, Update And Delete.**
 
