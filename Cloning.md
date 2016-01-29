@@ -1,9 +1,5 @@
 #**INSTRUCTIONS TO CLONE/OPEN CODE** 
 
-
-***
-
-
 ## **1) Download the ios-app project or clone the ios-app project using git clone on the command line**
      **The first option is to download the project:**
      1. Go back to the repo in which the project is present or open it in a new tab
