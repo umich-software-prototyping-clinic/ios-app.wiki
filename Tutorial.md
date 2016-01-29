@@ -5,7 +5,7 @@
 
 **2) Get familiar with the Object library in Xcode**
 
-**3) Follow tutorials online as needed for help; few examples are: [Online tutorials](https://github.com/umich-software-prototyping-clinic/ios-app/wiki/Online-tutorials)**
+**3) Follow tutorials online as needed for help; few examples are available here: [Online tutorials](https://github.com/umich-software-prototyping-clinic/ios-app/wiki/Online-tutorials)**
 
 **Example: Adding button to screen:**
 
