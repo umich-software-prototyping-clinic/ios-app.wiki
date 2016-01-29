@@ -2,8 +2,11 @@
 
 **The first option is to download the project:**
 1. Go back to the repo in which the project is present or open it in a new tab
+
 2. On the right just above the project files, there is an option that reads "Download ZIP"
+
 3. Click on it and download it.
+
 4. Open the files and you will find the ios-app project
 
 The second option is to use the command line on the terminal:
