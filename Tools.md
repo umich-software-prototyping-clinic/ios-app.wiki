@@ -1,4 +1,4 @@
-# LIST OF TOOLS
+# LIST OF TOOLS & INSTRUCTIONS TO DOWNLOAD
 ##Please read through these tools and download them as necessary.
 
 ##Development Tools: 
