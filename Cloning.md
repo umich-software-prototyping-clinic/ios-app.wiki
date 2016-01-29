@@ -10,6 +10,8 @@
 
 4. Open the files and you will find the ios-app project
 
+![](https://github.com/umich-software-prototyping-clinic/ios-app/blob/master/screenshots/download.png)
+
 **A.2) The second option is to use the command line on the terminal:**
 
 1. The terminal is an interface in which you can type and execute text based commands. For now this is all you have to know.
