@@ -12,6 +12,7 @@
 ##3) Parse API for backend
      * Let's stop for a second here. The full form of API is Application Program Interface. You can find a lot of resources to read more about what an API is if you just google it, rather than explaining it here.
      * Parse is a database that hold data in the form of rows and columns. Each of the columns has a specific attribute like employee, salary and joining date (all of which are corelated to one another).
+     * You can read a lot more about Parse right here : https://parse.com/docs/ios/guide
 
 ##4) Wireframe to show different screens and make the UI component more clear
      
