@@ -1,6 +1,6 @@
 #**INSTRUCTIONS TO CLONE/OPEN CODE** 
 
-**The first option is to download the project:**
+**A.1) The first option is to download the project:**
 
 1. Go back to the repo in which the project is present or open it in a new tab
 
@@ -10,7 +10,7 @@
 
 4. Open the files and you will find the ios-app project
 
-**The second option is to use the command line on the terminal:**
+**A.2) The second option is to use the command line on the terminal:**
 
 1. The terminal is an interface in which you can type and execute text based commands. For now this is all you have to know.
 
@@ -21,11 +21,11 @@
 4. This will take all the files in the repository and put them on you local machine ( a local  machine is another way of saying personal computer but since this is code and we are using the actual operating system it is called a local machine).
 
        
-**Download cocoapods to install pod files through this link https://cocoapods.org/**
+**B) Download cocoapods to install pod files through this link https://cocoapods.org/**
   
   You don't have to worry about what this is for now. This is an extension or to put it more plainly, a library that will help your project run. Just go to the specified website and follow the instructions on how to download cocoapods. 
 
-After following the above steps install the podfiles by doing pod install on command line:
+**C) After following the above steps install the podfiles by doing pod install on command line:**
 
 1. Go to the command line again in the same folder where you cloned your iOS application.
 
@@ -33,6 +33,6 @@ After following the above steps install the podfiles by doing pod install on com
 
 3. But other than that, cocoapods is needed in this application to use parse as the backend.
 
-**Open project that you cloned in step 1 by clicking the "iOS app.xcworkspace" file in the project directory of the current application by just double clicking on it**
+**D) Open project that you cloned in step 1 by clicking the "iOS app.xcworkspace" file in the project directory of the current application by just double clicking on it**
 
-**Once you opened it, on the top left, there will be a play button that you can use to run your application and right next to it will be the device that you can select to display it on. These devices range from iPhone 4s to iPhone 6s Plus. Run it on any one of them and it should work** 
+**E) Once you opened it, on the top left, there will be a play button that you can use to run your application and right next to it will be the device that you can select to display it on. These devices range from iPhone 4s to iPhone 6s Plus. Run it on any one of them and it should work** 
