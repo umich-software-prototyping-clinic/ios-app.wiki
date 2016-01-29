@@ -1,6 +1,6 @@
 #**INSTRUCTIONS TO CLONE/OPEN CODE** 
 
-## **1) Download the ios-app project or clone the ios-app project using git clone on the command line**
+1. **Read the [Introduction](https://github.com/umich-software-prototyping-clinic/web-app/wiki/Introduction-to-Web-App-Development)**
      **The first option is to download the project:**
      1. Go back to the repo in which the project is present or open it in a new tab
      2. On the right just above the project files, there is an option that reads "Download ZIP"
