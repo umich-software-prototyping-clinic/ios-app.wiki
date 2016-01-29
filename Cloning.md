@@ -21,4 +21,4 @@
 
 ## **4) Open project that you cloned in step 1 by clicking the "iOS app.xcworkspace" file in the project directory of the current application by just double clicking on it**
 
-## **5) Once you opened it, on the top left, there will be a play button that you can use to run your application and right next to it will be the device that you can select to display it on. These devices range from iPhone 4s to iPhone 6s Plus. Run it on any one of them and it should work. **
+## **5) Once you opened it, on the top left, there will be a play button that you can use to run your application and right next to it will be the device that you can select to display it on. These devices range from iPhone 4s to iPhone 6s Plus. Run it on any one of them and it should work**
