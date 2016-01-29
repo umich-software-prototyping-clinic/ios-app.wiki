@@ -2,7 +2,9 @@
 #TUTORIAL/START DEVELOPING
 
 **1) Get familiar with Swift, the language that we have used to develop the iOS application**
+
 **2) Get familiar with the Object library in Xcode**
+
 **3) Follow tutorials online as needed for help**
 
 **Example: Adding button to screen:**
