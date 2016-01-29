@@ -1,5 +1,6 @@
 #**INSTRUCTIONS TO CLONE/OPEN CODE**
 ## **1) Download this project or clone it using git clone on the command line**
+        * The first option is to download the project from the link on download project on the screen on which the project is present.
 
 ## **2) Download cocoapods to install pod files through this link https://cocoapods.org/**
 
