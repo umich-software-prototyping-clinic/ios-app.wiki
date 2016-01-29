@@ -5,6 +5,7 @@
      * Xcode is the IDE that you will use to develop your iOS applications
      * In order to download Xcode, please go to the Mac App Store on your computer and search for Xcode
      * Click "install" and follow the basic install instructions
+     * It should be very straightforward, all you have to do is wait for a few minutes depending on your internet connection
 ###2) Swift 
      * Swift is a programming language that is used to develop iOS applications
      * This language comes pre-installed with Xcode
