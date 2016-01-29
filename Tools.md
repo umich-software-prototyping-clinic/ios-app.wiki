@@ -2,7 +2,7 @@
 
 ##Development Tools: 
 ###1) Xcode
-     * Xcode is the IDE that you will use to develop your iOS applications
+   1.Xcode is the IDE that you will use to develop your iOS applications
      * In order to download Xcode, please go to the Mac App Store on your computer and search for Xcode
      * Click "install" and follow the basic install instructions
      * It should be very straightforward, all you have to do is wait for a few minutes depending on your internet connection
