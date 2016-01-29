@@ -16,7 +16,7 @@
      * We will be using Parse as the backend database for our application
      * You can read a lot more about Parse right here : [Parse](http://parse.com/)
 
-##Version Control
+##Version Control:
 
 ###1) Git and Github for version control:
      * Git is a version control system; think of it as a series of snapshots of your code. You see a path of these snapshots, in which order they where created. You can make branches to experiment and come back to snapshots you took.
