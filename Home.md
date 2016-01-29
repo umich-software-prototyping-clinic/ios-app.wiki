@@ -1,8 +1,6 @@
 # Welcome to the iOS wiki!
 ##Created by: Yeshwanth Devabaktuni, Waleed Khan, Paramveer Singh
 
-#--------#
-
 ##The application in this repository is an example CRUD application
 
 # **CRUD stands for - Create, Retrieve, Update And Delete.**
