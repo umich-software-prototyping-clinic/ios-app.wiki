@@ -1,7 +1,7 @@
 
 #TUTORIAL/START DEVELOPING
 
-**1) Get familiar with Swift, the language that we have used to develop the iOS application**
+**1) Get familiar with Swift, the language that we have used to develop the iOS application here [Swift tutorials](http://www.raywenderlich.com/115253/swift-2-tutorial-a-quick-start)**
 
 **2) Get familiar with the Object library in Xcode**
 
