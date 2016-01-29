@@ -5,7 +5,7 @@
 
 
 ## **1) Download the ios-app project or clone the ios-app project using git clone on the command line**
-     The first option is to download the project: 
+     **The first option is to download the project:**
      1. Go back to the repo in which the project is present or open it in a new tab
      2. On the right just above the project files, there is an option that reads "Download ZIP"
      3. Click on it and download it.
