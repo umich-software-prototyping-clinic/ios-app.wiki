@@ -5,23 +5,23 @@
 
 
 ## **1) Download the ios-app project or clone the ios-app project using git clone on the command line**
-        * The first option is to download the project: 
-          1. Go back to the repo in which the project is present or open it in a new tab
-          2. On the right just above the project files, there is an option that reads "Download ZIP"
-          3. Click on it and download it.
-          4. Open the files and you will find the ios-app project
+     The first option is to download the project: 
+     1. Go back to the repo in which the project is present or open it in a new tab
+     2. On the right just above the project files, there is an option that reads "Download ZIP"
+     3. Click on it and download it.
+     4. Open the files and you will find the ios-app project
 
-        * The second option is to use the command line on the terminal:
-          1. The terminal is an interface in which you can type and execute text based commands. For 
+     The second option is to use the command line on the terminal:
+     1. The terminal is an interface in which you can type and execute text based commands. For 
              now this is all you have to know.
-          2. On the command line open a folder in which you would like to put all you iOS  app creations 
+     2. On the command line open a folder in which you would like to put all you iOS  app creations 
              (just  a recommendation, any folder will do the job)
-          3. Type the command git clone <project link> ios_application( or any other name of choice, 
+     3. Type the command git clone <project link> ios_application( or any other name of choice, 
              this is just a name given on the local machine and will not affect the main files in the 
              git repository). 
-          4. This will take all the files in the repository and put them on you local machine ( a local 
-             machine is another way of saying personal computer but since this is code and we are using 
-             the actual operating system it is called a local machine).
+     4. This will take all the files in the repository and put them on you local machine ( a local 
+        machine is another way of saying personal computer but since this is code and we are using 
+        the actual operating system it is called a local machine).
              [setup guide](https://github.com/umich-software-prototyping-clinic/web-app/wiki)
        
 ## **2) Download cocoapods to install pod files through this link https://cocoapods.org/**
