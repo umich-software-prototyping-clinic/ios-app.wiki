@@ -22,6 +22,7 @@
           4. This will take all the files in the repository and put them on you local machine ( a local 
              machine is another way of saying personal computer but since this is code and we are using 
              the actual operating system it is called a local machine).
+             [setup guide](https://github.com/umich-software-prototyping-clinic/web-app/wiki)
        
 ## **2) Download cocoapods to install pod files through this link https://cocoapods.org/**
         * You don't have to worry about what this is for now. This is an extension or to put it more 
