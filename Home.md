@@ -6,6 +6,6 @@ This wiki will guide you through downloading the example app and starting to dev
 Start by following these steps:
 
 ###You should follow the links in this order:
-###1) Tools
-###2) Cloning
-###3) Tutorial
+1. **Read the [Introduction]**
+2. **Read the [Introduction]**
+3. **Read the [Introduction]**
