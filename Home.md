@@ -6,6 +6,6 @@ This wiki will guide you through downloading the example app and starting to dev
 Start by following these steps:
 
 ###You should follow the links in this order:
-1. **Read the [Introduction]**
+1. **Read the [Introduction](https://github.com/umich-software-prototyping-clinic/ios-app/wiki/Introduction-to-ios-dev)**
 2. **Read the [Introduction]**
 3. **Read the [Introduction]**
