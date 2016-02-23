@@ -10,5 +10,5 @@ Start by following these steps:
 2. **Install all of the tools from [the tools list](https://github.com/umich-software-prototyping-clinic/ios-app/wiki/Tools)**
 3. **Download this project to your computer.**
 Follow the [Download instructions](https://github.com/umich-software-prototyping-clinic/ios-app/wiki/Download-Instructions) to copy the project files.
-4.**Learn how to add a button in our app**
+4. **Learn how to add a button in our app**
 Follow our [guide to adding a button](https://github.com/umich-software-prototyping-clinic/ios-app/wiki/Adding-a-button). You can view changes by reloading the page.
