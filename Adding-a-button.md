@@ -4,28 +4,28 @@
 
 ![] (http://www.weston-fl.com/blog/images/xcode4-select-sourcefile.jpg)  
 2. Click on viewController.swift in the Project Navigator. This will bring up the file. In order to add a button, we will be adding code to this file.  
-3. In the "ViewController" class, create a new function called "createButton()"  
-4. First, we create the button: 
+3. In the "ViewController" class, create a new function called "createButton()". The following steps guide you through the creation of the button:  
+**First, we create the button: 
 ```
 let button = UIButton();
 ```
-5. Then, we add a "title" or name for the button:
+**Then, we add a "title" or name for the button:
 ```
 button.setTitle("Add", forState: .Normal)
 ```
-6. Then, we make the button blue in color
+**Then, we make the button blue in color
 ```
 button.setTitleColor(UIColor.blueColor(), forState: .Normal)
 ```
-7. After this, we add the position and size of the button
+**After this, we add the position and size of the button
 ```
 button.frame = CGRectMake(200, 65, 46, 30) // X, Y, width, height
 ```
-8. Then, we add a target to the button so that the "buttonPressed" function is called whenever the button is pressed. We still need to define this function
+**Then, we add a target to the button so that the "buttonPressed" function is called whenever the button is pressed. We still need to define this function
 ```
 button.addTarget(self, action: "buttonPressed:", forControlEvents: .TouchUpInside)
 ```
-9. Then, we add the button to the view.
+**Then, we add the button to the view.
 ```
 self.view.addSubview(button)
 ```
