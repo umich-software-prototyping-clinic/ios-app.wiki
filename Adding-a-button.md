@@ -13,19 +13,19 @@ let button = UIButton();
 ```
 button.setTitle("Add", forState: .Normal)
 ```
-**Then, we make the button blue in color**
+**Then, we make the button blue in color:**
 ```
 button.setTitleColor(UIColor.blueColor(), forState: .Normal)
 ```
-**After this, we add the position and size of the button**
+**After this, we add the position and size of the button:**
 ```
 button.frame = CGRectMake(200, 65, 46, 30) // X, Y, width, height
 ```
-**Then, we add a target to the button so that the "buttonPressed" function is called whenever the button is pressed. We still need to define this function**
+**Then, we add a target to the button so that the "buttonPressed" function is called whenever the button is pressed. We still need to define this function.**
 ```
 button.addTarget(self, action: "buttonPressed:", forControlEvents: .TouchUpInside)
 ```
-**Then, we add the button to the view.**
+**Then, we add the button to the view:**
 ```
 self.view.addSubview(button)
 ```
