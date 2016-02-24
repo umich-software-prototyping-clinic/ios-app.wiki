@@ -14,7 +14,8 @@
 
 **A.2) The second option is to use the command line on the terminal:**
 
-1. The terminal is an interface in which you can type and execute text based commands. For now this is all you have to know.
+1. The terminal is an interface in which you can type and execute text based commands. For now this is all you have to know. To find terminal on mac, type 'terminal' on spotlight search and select Terminal to open it. It should look something like this:
+
 
 2. On the command line open a folder in which you would like to put all you iOS  app creations (just  a recommendation, any folder will do the job)
 
