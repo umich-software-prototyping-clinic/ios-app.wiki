@@ -59,3 +59,6 @@ override func viewDidLoad() {
         createButton()
     }
 ```
+
+**You have now created a button. Here is a picture of the alert that should pop up when the button is clicked:**
+![] (http://webindream.com/wp-content/uploads/2015/02/iOS-Simulator-Screen-Shot-Feb-18-2015-3.20.49-PM.png) 
