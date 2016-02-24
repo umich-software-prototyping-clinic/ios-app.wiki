@@ -8,14 +8,14 @@
 4. This function will be defined as follows:  
 ```
 func createButton () {
-        let button = UIButton();
-        button.setTitle("Add", forState: .Normal)
-        button.setTitleColor(UIColor.blueColor(), forState: .Normal)
-        button.frame = CGRectMake(200, 65, 46, 30) // X, Y, width, height
-        button.addTarget(self, action: "buttonPressed:", forControlEvents: .TouchUpInside)
+        let button = UIButton(); //We first create a button by making an instance of the UIButton class (this is built into Swift)
+        button.setTitle("Add", forState: .Normal) //We add a "title" or name for the button
+        button.setTitleColor(UIColor.blueColor(), forState: .Normal) //We make the button blue in color
+        button.frame = CGRectMake(200, 65, 46, 30) // X, Y, width, height //We add the position and size of the button
+        button.addTarget(self, action: "buttonPressed:", forControlEvents: .TouchUpInside) //This line makes it so that the "buttonPressed" function is called whenever the button is pressed. We still need to define this function
         self.view.addSubview(button)
     }
-```   
+```     
 4. Then add an action to the button by typing in the next line: button.addTarget(self,action: "printAction",forControlEvents: .TouchUpInside)  
 5. Create a new function named "printAction" underneath this code and make it print some text to the screen  
 6. Click the "play" button on the top left of Xcode and you should see this button in your application  
