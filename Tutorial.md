@@ -1,5 +1,5 @@
 
-#TUTORIAL/START DEVELOPING
+#Tutorials/Start Developing
 
 **1) Get familiar with Swift, the language that we have used to develop the iOS application by using these [Swift tutorials](http://www.raywenderlich.com/115253/swift-2-tutorial-a-quick-start)**
 
