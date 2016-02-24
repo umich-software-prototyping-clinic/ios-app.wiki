@@ -23,7 +23,7 @@ You can simply paste the keys into a word document or some other temporary place
 ### Now, you should have the following two keys that we need to be able to connect to parse. 
 1. Open the project in Xcode
 Open **Xcode**, and use **File > Open**. Select **AppDelegate.swift** and click the open button. This will open the file.
-2. Now, you want to add the following code in the file and then add in your keys in front of the keys specified (i.e. Application ID and Client key)
+2. Now, you want to add the following function in the file and then add in your keys in front of the keys specified (i.e. Application ID and Client key)
 ![](https://github.com/umich-software-prototyping-clinic/ios-app/blob/master/screenshots/parse.keys.png)
 3. Use **File > Save** to save the file.
 
