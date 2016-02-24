@@ -14,4 +14,4 @@ Follow the [Download instructions](https://github.com/umich-software-prototyping
 Follow the [parse keys guide](https://github.com/umich-software-prototyping-clinic/ios-app/wiki/Parse-guide) to configure the app to work with your parse account.
 5. **Learn how to add a button in our app**
 Follow our [guide to adding a button](https://github.com/umich-software-prototyping-clinic/ios-app/wiki/Adding-a-button). You can view changes by reloading the page.
-6. **[Learn ios development]()**
+6. **[Learn ios development](https://github.com/umich-software-prototyping-clinic/ios-app/wiki/Tutorial)**
