@@ -8,3 +8,7 @@ The Object library in Xcode contains all the different objects, such as button, 
 ![] (http://appliftonews.ru/upload/img/103.png)
 
 **3) Follow tutorials online as needed for help; an example is available here: [iOS Development Tutorial](https://developer.apple.com/library/ios/referencelibrary/GettingStarted/DevelopiOSAppsSwift/)**
+
+# General Q&A
+* [Stack Overflow](http://stackoverflow.com/) - Q&A for technical software topics. Good for specific questions like "What does this error mean"
+* [Quora](https://www.quora.com/) - Q&A for general topics. Good advice on entrepreneurship, start ups, programming practices, etc. 
