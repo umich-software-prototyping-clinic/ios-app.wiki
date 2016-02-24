@@ -4,7 +4,7 @@
 
 ![] (http://www.weston-fl.com/blog/images/xcode4-select-sourcefile.jpg)  
 2. Click on viewController.swift in the Project Navigator. This will bring up the file. In order to add a button, we will be adding code to this file.  
-3. In the "ViewController" class, create a new function called "createButton()". The following steps guide you through the creation of the button:  
+3. In the "ViewController" class, create a new method called "createButton()". The following steps guide you through the creation of the button:  
 **First, we create the button:** 
 ```
 let button = UIButton();
@@ -21,7 +21,7 @@ button.setTitleColor(UIColor.blueColor(), forState: .Normal)
 ```
 button.frame = CGRectMake(200, 65, 46, 30) // X, Y, width, height
 ```
-**Then, we add a target to the button so that the "buttonPressed" function is called whenever the button is pressed. We still need to define this function.**
+**Then, we add a target to the button so that the "buttonPressed" method is called whenever the button is pressed. We still need to define this method.**
 ```
 button.addTarget(self, action: "buttonPressed:", forControlEvents: .TouchUpInside)
 ```
@@ -29,7 +29,7 @@ button.addTarget(self, action: "buttonPressed:", forControlEvents: .TouchUpInsid
 ```
 self.view.addSubview(button)
 ```
-*After the above steps, the "createButton()" function should have the following code:*  
+*After the above steps, the "createButton()" method should have the following code:*  
 ```
 func createButton () {
         let button = UIButton();
@@ -40,8 +40,8 @@ func createButton () {
         self.view.addSubview(button)
     }
 ```
-**Now, we will define the "buttonPressed" function, which will also be placed in the ViewController Class. This function
-will create an alert message that will pop up when the button is pressed. Here is the code for this function:** 
+**Now, we will define the "buttonPressed()" method, which will also be placed in the ViewController Class. This method
+will create an alert message that will pop up when the button is pressed. Here is the code for this method:** 
 ```
 func buttonPressed(sender: UIButton!) {
         var alertView = UIAlertView();
@@ -51,5 +51,11 @@ func buttonPressed(sender: UIButton!) {
         alertView.show();
     }
 ```
-
-
+**Now, we need to call the "createButton()" method in the "viewDidLoad()" method. The updated "viewDidLoad()" method
+will be the following:**  
+```
+override func viewDidLoad() {
+        super.viewDidLoad()
+        createButton()
+    }
+```
