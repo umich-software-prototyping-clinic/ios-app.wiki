@@ -29,8 +29,17 @@ button.addTarget(self, action: "buttonPressed:", forControlEvents: .TouchUpInsid
 ```
 self.view.addSubview(button)
 ```
-     
-4. Then add an action to the button by typing in the next line: button.addTarget(self,action: "printAction",forControlEvents: .TouchUpInside)  
-5. Create a new function named "printAction" underneath this code and make it print some text to the screen  
-6. Click the "play" button on the top left of Xcode and you should see this button in your application  
-7. Every time you click this button, some text should print to the screen  
+*After the above steps, the "createButton()" function should have the following code:*  
+```
+func createButton () {
+        let button = UIButton();
+        button.setTitle("Add", forState: .Normal)
+        button.setTitleColor(UIColor.blueColor(), forState: .Normal)
+        button.frame = CGRectMake(200, 65, 46, 30) // X, Y, width, height
+        button.addTarget(self, action: "buttonPressed:", forControlEvents: .TouchUpInside)
+        self.view.addSubview(button)
+    }
+```
+
+
+
