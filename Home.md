@@ -15,4 +15,3 @@ Follow our [guide to adding a button](https://github.com/umich-software-prototyp
 5. **Add the parse keys to the app**
 Follow the [parse keys guide](https://github.com/umich-software-prototyping-clinic/ios-app/wiki/Parse-guide) to configure the app to work with your parse account.
 6. **[Learn ios development]()**
-For now, focus on HTML, Bootstrap and Angular.
