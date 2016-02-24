@@ -29,4 +29,4 @@ Open **SublimeText**, and use **File > Open**. Select the **web-app-master** fol
 ![](http://i.imgur.com/HDV0JRm.png)
 
 ## Now your app can talk to Parse!
-You can now go to step 5 in the [setup guide](https://github.com/umich-software-prototyping-clinic/web-app/wiki)
+You can now go to step 5 in the [setup guide](https://github.com/umich-software-prototyping-clinic/ios-app/wiki)
