@@ -20,10 +20,12 @@ You can simply paste the keys into a word document or some other temporary place
 ![](http://i.imgur.com/zWMyVOs.png)
 
 # Add keys to the app
-### You should have the two keys from the [parse guide](https://github.com/umich-software-prototyping-clinic/web-app/wiki/Parse-Setup). If you don't have these, complete that guide and come back here.
+### Now, you should have the following two keys that we need to be able to connect to parse. 
 1. Open the project in Xcode
 Open **Xcode**, and use **File > Open**. Select **AppDelegate.swift** and click the open button. This will open the file.
-2. Use **File > Save** to save the file.
+2. Now, you want to add the following code in the file and then add in your keys in front of the keys specified.
+
+3. Use **File > Save** to save the file.
 
 ## Now your app can talk to Parse!
 You can now go to step 5 in the [setup guide](https://github.com/umich-software-prototyping-clinic/ios-app/wiki)
