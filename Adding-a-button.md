@@ -1,1 +1,11 @@
-efer
+**Here is an example of how to add a button to the screen:**  
+
+1. Find the "project navigator" in Xcode. We have attached a screenshot of what it looks like here:  
+
+![] (http://www.weston-fl.com/blog/images/xcode4-select-sourcefile.jpg)  
+2. Click on viewController.swift in the Project Navigator. This will bring up the file.  
+3. Create a new button by typing: let button = UIButton() in the file.  
+4. Then add an action to the button by typing in the next line: button.addTarget(self,action: "printAction",forControlEvents: .TouchUpInside)  
+5. Create a new function named "printAction" underneath this code and make it print some text to the screen  
+6. Click the "play" button on the top left of Xcode and you should see this button in your application  
+7. Every time you click this button, some text should print to the screen  
