@@ -5,7 +5,7 @@
 ![] (http://www.weston-fl.com/blog/images/xcode4-select-sourcefile.jpg)  
 2. Click on viewController.swift in the Project Navigator. This will bring up the file. In order to add a button, we will be adding code to this file.  
 3. In the "ViewController" class, create a new function called "createButton()". The following steps guide you through the creation of the button:  
-**First, we create the button: 
+**First, we create the button:** 
 ```
 let button = UIButton();
 ```
@@ -17,7 +17,7 @@ button.setTitle("Add", forState: .Normal)
 ```
 button.setTitleColor(UIColor.blueColor(), forState: .Normal)
 ```
-**After this, we add the position and size of the button
+**After this, we add the position and size of the button**
 ```
 button.frame = CGRectMake(200, 65, 46, 30) // X, Y, width, height
 ```
