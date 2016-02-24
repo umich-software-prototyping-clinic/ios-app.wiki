@@ -17,9 +17,10 @@
 1. The terminal is an interface in which you can type and execute text based commands. For now this is all you have to know. To find terminal on mac, type 'terminal' on spotlight search and select Terminal to open it. It should look something like this:
 ![](https://github.com/umich-software-prototyping-clinic/ios-app/blob/master/screenshots/terminal.png)
 
-2. On the command line open a folder in which you would like to put all you iOS  app creations (just  a recommendation, any folder will do the job)
+2. Now, on the command line open a folder in which you would like to put all you iOS app creations. To open a new folder just type the command: mkdir folder_name (here, 'folder_name' would be the name of the folder that you wish to have)
 
-3. Type the command git clone <project link> ios_application( or any other name of choice, this is just a name given on the local machine and will not affect the main files in the git repository). 
+3. Then, go into the new folder that you created and type the command: cd folder_name. 
+After that, type the command: git clone <project link> ios_application (or any other name of choice, this is just a name given on the local machine and will not affect the main files in the git repository). 
 
 4. This will take all the files in the repository and put them on you local machine ( a local  machine is another way of saying personal computer but since this is code and we are using the actual operating system it is called a local machine).
 
