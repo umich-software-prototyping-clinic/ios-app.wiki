@@ -40,6 +40,16 @@ func createButton () {
         self.view.addSubview(button)
     }
 ```
-
+**Now, we will define the "buttonPressed" function, which will also be placed in the ViewController Class. This function
+will create an alert message that will pop up when the button is pressed. Here is the code for this function:** 
+```
+func buttonPressed(sender: UIButton!) {
+        var alertView = UIAlertView();
+        alertView.addButtonWithTitle("OK");
+        alertView.title = "Alert";
+        alertView.message = "Button Pressed!!!";
+        alertView.show();
+    }
+```
 
 
