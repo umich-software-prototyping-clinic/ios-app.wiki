@@ -9,11 +9,11 @@
 ```
 let button = UIButton();
 ```
-**Then, we add a "title" or name for the button:
+**Then, we add a "title" or name for the button:**
 ```
 button.setTitle("Add", forState: .Normal)
 ```
-**Then, we make the button blue in color
+**Then, we make the button blue in color**
 ```
 button.setTitleColor(UIColor.blueColor(), forState: .Normal)
 ```
@@ -21,11 +21,11 @@ button.setTitleColor(UIColor.blueColor(), forState: .Normal)
 ```
 button.frame = CGRectMake(200, 65, 46, 30) // X, Y, width, height
 ```
-**Then, we add a target to the button so that the "buttonPressed" function is called whenever the button is pressed. We still need to define this function
+**Then, we add a target to the button so that the "buttonPressed" function is called whenever the button is pressed. We still need to define this function**
 ```
 button.addTarget(self, action: "buttonPressed:", forControlEvents: .TouchUpInside)
 ```
-**Then, we add the button to the view.
+**Then, we add the button to the view.**
 ```
 self.view.addSubview(button)
 ```
