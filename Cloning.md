@@ -2,7 +2,7 @@
 
 **A.1) The first option is to download the project:**
 
-1. Go back to the repository in Github in which the project is present or open it in a new tab
+1. Go back to the repository in Github in which the project is present or open it in a new tab.
 
 2. On the right just above the project files, there is an option that reads "Download ZIP"
 
@@ -23,6 +23,9 @@
 After that, type the command: git clone <project link> ios_application (or any other name of choice, this is just a name given on the local machine and will not affect the main files in the git repository). 
 
 4. This will take all the files in the repository and put them on you local machine ( a local  machine is another way of saying personal computer but since this is code and we are using the actual operating system it is called a local machine).
+
+Note: If you don't remember where you made your repository, just write the following command on the terminal:
+find ~/ -type f -name "folder_name"
 
 ![](https://github.com/umich-software-prototyping-clinic/ios-app/blob/master/screenshots/download1.png) 
       
