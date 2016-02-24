@@ -12,3 +12,5 @@ Start by following these steps:
 Follow the [Download instructions](https://github.com/umich-software-prototyping-clinic/ios-app/wiki/Download-Instructions) to copy the project files.
 4. **Learn how to add a button in our app**
 Follow our [guide to adding a button](https://github.com/umich-software-prototyping-clinic/ios-app/wiki/Adding-a-button). You can view changes by reloading the page.
+4. **Add the parse keys to the app**
+Follow the [parse keys guide](https://github.com/umich-software-prototyping-clinic/ios-app/wiki/Parse-guide) to configure the app to work with your parse account.
