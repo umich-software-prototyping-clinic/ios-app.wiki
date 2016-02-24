@@ -7,4 +7,4 @@
 The Object library in Xcode contains all the different objects, such as button, text fields, tables, etc. that you will need while developing your application. Here is a screenshot of the Object library in Xcode:  
 ![] (http://appliftonews.ru/upload/img/103.png)
 
-**3) Follow tutorials online as needed for help; few examples are available here: [Online tutorials](https://github.com/umich-software-prototyping-clinic/ios-app/wiki/Online-tutorials)**
+**3) Follow tutorials online as needed for help; an example is available here: [iOS Development Tutorial](https://developer.apple.com/library/ios/referencelibrary/GettingStarted/DevelopiOSAppsSwift/)**
