@@ -1,4 +1,4 @@
-[Please see the web glossary for a full list of terms](https://github.com/umich-software-prototyping-clinic/web-app/wiki/Glossary)
+##Please see the [web glossary](https://github.com/umich-software-prototyping-clinic/web-app/wiki/Glossary) for a full list of terms
 
 # This is a Glossary of Terms that we use throughout this tutorial
 * **API** - Application Programming Interface. APIs are a set of functions that an application can call on to do some work for them. We use Parse's API to get data from the Parse database. Parse stores the data, and the API allows the app to access that data.
