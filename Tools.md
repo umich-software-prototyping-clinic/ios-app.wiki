@@ -37,3 +37,6 @@
    3. GitHub, is a web-page on which you can publish your Git repositories and collaborate with other people.
 
    4. You can learn more about Github and download Github for Desktop from here: [Download Github](https://desktop.github.com/)
+
+##Great! 
+Now that you have all of the tools, go to step 3 in the [setup guide](https://github.com/umich-software-prototyping-clinic/ios-app/wiki/Home)
