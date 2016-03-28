@@ -18,3 +18,5 @@ Native applications are written in Swift, which is a programming language,
 This app uses [**Parse**](http://parse.com/) as the backend. Parse acts as a **database**, so any data that the app needs to keep track of goes into Parse. Currently, the database just has a user table, but parse allows for many more complex tables and relationships between those tables. 
 
 ## Technologies used here
+
+Swift is the main language used for development. Parse is the backend database that is used for the application.
