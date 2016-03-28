@@ -1,5 +1,5 @@
 ## This is a list of tools that will get you started with local development.
-##Please read through these tools and download them as necessary.
+###Please read through these tools and download them as necessary.
 
 ##Development Tools: 
 ###A) Xcode
