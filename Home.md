@@ -6,7 +6,7 @@ This wiki will guide you through downloading the example app and starting to dev
 Start by following these steps:
 
 ###You should follow the links in this order:
-1. **Read the [Introduction](https://github.com/umich-software-prototyping-clinic/ios-app/wiki/Introduction-to-ios-dev)**
+1. **Read the [Introduction](https://github.com/umich-software-prototyping-clinic/ios-app/wiki/Introduction-to-iOS-Development)**
 2. **Install all of the tools from [the tools list](https://github.com/umich-software-prototyping-clinic/ios-app/wiki/Tools)**
 3. **Download this project to your computer.**
 Follow the [Download instructions](https://github.com/umich-software-prototyping-clinic/ios-app/wiki/Download-Instructions) to copy the project files.
