@@ -1,4 +1,4 @@
-# We will sign up for Parse
+# How to sign up for Parse
 You need your own parse account to use the template app. Accounts are free, but Parse starts charging after a certain level of activity. For an MVP, you will not reach that threshold.
 
 1. Go to <a href="http://parse.com/" target="_blank">parse.com</a> and click the 'start now for free' button
@@ -20,7 +20,7 @@ You can simply paste the keys into a word document or some other temporary place
 ![](http://i.imgur.com/zWMyVOs.png)
 
 # Add keys to the app
-### Now, you should have the following two keys that we need to be able to connect to parse: Application ID and Client key
+### Now, you should have the following two keys that you need to be able to connect to parse: Application ID and Client key
 1. Open the project in Xcode
 Open **Xcode**, and use **File > Open**. Select **AppDelegate.swift** and click the open button. This will open the file.
 2. Now, you want to add the following function in the file and then add in your keys in front of the keys specified (i.e. Application ID and Client key)
