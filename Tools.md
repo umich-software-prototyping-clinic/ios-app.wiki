@@ -23,7 +23,7 @@
 ###C) Parse Backend Services
    1. Parse provides a database that holds data in the form of rows and columns. Each of the columns has a specific attribute like employee, salary and joining date (all of which are corelated to one another).
 
-   2. We will be using Parse as the backend database for our application
+   2. Parse serves as the backend database for the application.
 
    3. You can read a lot more about Parse right here : [Parse](http://parse.com/)
 
