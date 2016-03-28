@@ -1,6 +1,12 @@
 # This is a beginner's guide to get you comfortable with concepts
 ## Introduction
-By following this guide, you can start building an ios app. **iOS apps** are interactive native applications. For example, the application, angry birds is an iOS application. This is all done in Swift.
+By following this guide, you can start building an iOS app. **iOS apps** are interactive native applications. For example, the application, Angry Birds is an iOS application. This is all done in Swift.
+
+## Mobile Applications
+A mobile application is a computer program designed to run on mobile devices such as smartphones and tablet computers. Most such devices are sold with several apps bundled as pre-installed software, such as a web browser, email client, calendar, mapping program, and an app for buying music or other media or more apps. Some pre-installed apps can be removed by an ordinary uninstall process, thus leaving more storage space for desired ones. Where the software does not allow this, some devices can be rooted to eliminate the undesired apps.
+
+## Front End Portion
+The front end of a mobile application is the interface that the user interacts with when using the application. The appearance of the application is largely driven by front-end development.
 
 ## Native iOS applications
 An iOS application is a collection of files that one computer, called the **server**, sends to another, called the **client**.
