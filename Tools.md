@@ -29,7 +29,7 @@
 
 ##Version Control:
 
-###A) Git and Github for version control:
+###Git and Github for version control:
    1. Git is a version control system; think of it as a series of snapshots of your code. You see a path of these snapshots, in which order they where created. You can make branches to experiment and come back to snapshots you took.
 
    2. Git has a lot of documentation online so please review it as well if possible. Knowing git will help you a lot. Here is a link to help you learn about Git: [Git](https://www.atlassian.com/git/tutorials/setting-up-a-repository/git-clone)
