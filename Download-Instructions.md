@@ -19,7 +19,7 @@
 
 3. Type the command git clone <project link> ios_application( or any other name of choice, this is just a name given on the local machine and will not affect the main files in the git repository). 
 
-4. This will take all the files in the repository and put them on you local machine ( a local  machine is another way of saying personal computer but since this is code and we are using the actual operating system it is called a local machine).
+4. This will take all the files in the repository and put them on you local machine ( a local  machine is another way of saying personal computer but since this is code and you are using the actual operating system it is called a local machine).
 
 ![](https://github.com/umich-software-prototyping-clinic/ios-app/blob/master/screenshots/download1.png) 
       
