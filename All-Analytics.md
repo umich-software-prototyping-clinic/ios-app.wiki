@@ -29,4 +29,7 @@ In order to understand this better, let's do an example of this and how to track
 
 4. You should see a table of different values for each of the events that you have put
 
+Here is a screenshot showing all the above options:
+
+![](http://i.imgur.com/m9zgFp0.png?1)
 
