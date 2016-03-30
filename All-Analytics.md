@@ -21,5 +21,5 @@ There are a number of ways to track analytics using code on Parse, but the easie
 
 In order to understand this better, let's do an example of this and how to track it.
 
-First type **PFAnalytics.trackEvent("@Openpage");** in the **viewDidLoad()** function in your ViewController function of Choice that you would like to track.
+1. First type **PFAnalytics.trackEvent("@Openpage");** in the **viewDidLoad()** function in your ViewController function of Choice that you would like to track.
 
