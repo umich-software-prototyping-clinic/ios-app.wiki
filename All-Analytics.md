@@ -35,3 +35,4 @@ Here is a screenshot showing all the above options:
 
 ![](http://i.imgur.com/m9zgFp0.png?1)
 
+Note: Unfortunately Parse has changed a bit and writing custom code for tracking on Charts is not an option anymore. They have a built-in mechanism of making custom events from predefined analytics functions.
