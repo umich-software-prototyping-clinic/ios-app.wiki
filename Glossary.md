@@ -2,7 +2,7 @@
 
 ##Please see the [web glossary](https://github.com/umich-software-prototyping-clinic/web-app/wiki/Glossary) for a full list of terms
 
-**Clone**
+**Clone**  
 To clone a repository means to download a repository to your local machine through the command line on terminal.
 
 **Swift**  
