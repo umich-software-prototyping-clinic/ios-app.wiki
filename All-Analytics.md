@@ -10,6 +10,9 @@ This overrides the function and sets up the Parse analytics instance, to be able
 
 This wiki contains information about Custom Analysis of iOS applications.
 
-Parse does not have the best analytics so Google Analytics is used as well.
-
 **PARSE CUSTOM ANALYTICS**
+
+There are a number of ways to track analytics using code on Parse, but the easiest and best way to do it is by using triggers. Simply put a trigger on every page where once clicked or loaded will trigger a function that will send all the information 
+
+In order to understand this better, let's do an example of this and how to track it.
+
