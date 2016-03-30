@@ -23,3 +23,10 @@ In order to understand this better, let's do an example of this and how to track
 
 1. First type **PFAnalytics.trackEvent("@Openpage");** in the **viewDidLoad()** function in your ViewController function of Choice that you would like to track.
 
+2. Next, all you have to do is run the application locally and the tracking should begin.
+
+3. Go to the Parse Dashboard -> Analytics -> Explorer -> Tables -> Add Query -> Choose Option from Recent Queries.
+
+4. You should see a table of different values for each of the events that you have put
+
+
