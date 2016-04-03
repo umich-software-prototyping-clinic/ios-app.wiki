@@ -3,7 +3,7 @@ There are 2 ways of getting analytics in iOS-app development.
 The first way of doing it is by using just the [Parse Dashboard](https://github.com/umich-software-prototyping-clinic/web-app/wiki/Using-Parse-for-Analytics). In order to be able to use this, the following code needs to be pasted in the AppDelegate.swift file, in the func application:
 
 **Parse.enableLocalDatastore()**
-**Parse.setApplicationId("[YOUR APPLICATION ID]", clientKey:**  **"YOUR KEY")**
+**Parse.setApplicationId("[YOUR APPLICATION ID]", clientKey:**  **"[YOUR KEY]")**
 **PFAnalytics.trackAppOpenedWithLaunchOptionsInBackground(launchOptions, block: nil)**
 
 This is a screenshot of that:
