@@ -6,6 +6,6 @@ Google Analytics is very specialized and offers many services for analytics. Bef
 
 2. Next, you will get a **.plist** file that you need to download. 
 
-3. Now place this plist file in the project directory like so, in the picture below.
+3. Now place this .plist file in the project directory like so, in the picture below.
 
 ![](http://i.imgur.com/tmBU7Jy.png)
