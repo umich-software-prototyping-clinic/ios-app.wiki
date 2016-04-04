@@ -30,6 +30,7 @@ Now after all of the above steps are done, we focus on overriding some functions
      Here is a screenshot to make things easier for you:
      ![](http://i.imgur.com/ILeIkgE.png)
 
+     What this does is that it tracks all the functionalities given below.
 
    * Google Analytics can be used to track the following
      1. # of sessions
