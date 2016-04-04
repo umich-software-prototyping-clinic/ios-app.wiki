@@ -12,7 +12,7 @@ Google Analytics is very specialized and offers many services for analytics. Bef
 
 ![](http://i.imgur.com/tmBU7Jy.png)
 
-Now after all of the above steps are done, we focus on overriding some functions in the AppDelegate.m function.
+**USING GOOGLE ANALYTICS**
 
 1. First, put the starter code given in the tutorial in the appropriate function in AppDelegate.m. It would look something like this.
 
