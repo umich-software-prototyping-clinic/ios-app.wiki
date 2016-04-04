@@ -11,3 +11,9 @@ NOTE: In one of the steps, the iOS bundle id is asked for. In this spot select t
 3. Now place this .plist file in the project directory like so, in the picture below.
 
 ![](http://i.imgur.com/tmBU7Jy.png)
+
+Now after all of the above steps are done, we focus on overriding some functions in the AppDelegate.m function.
+
+1. First, put the starter code given in the tutorial in the appropriate function in AppDelegate.m. It would look something like this.
+
+![](http://i.imgur.com/abTgp5P.png)
