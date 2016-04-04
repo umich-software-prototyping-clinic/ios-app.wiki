@@ -39,4 +39,6 @@ Now after all of the above steps are done, we focus on overriding some functions
      4. Session duration
      5. Screens per session
      6. Exact number of views on each screen (total, not per session)
- 
+
+3. Now that the basic functionality has been setup, we can move on to bigger and better things described below!<br/>
+    
