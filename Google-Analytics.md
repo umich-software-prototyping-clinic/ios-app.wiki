@@ -18,7 +18,7 @@ Google Analytics is very specialized and offers many services for analytics. Bef
 
 ![](http://i.imgur.com/abTgp5P.png)
 
-2. Next, in order to track all the significant analytics of the application. There is a certain amount of code that needs to be included in the source code of the application.
+2.  Next, in order to track all the significant analytics of the application. There is a certain amount of code that needs to be included in the source code of the application.
 
    Code Usage And Analytics Capabilites:<br/>
    * Include the following started code on your Home Screen inside the viewDidLoad function
@@ -40,5 +40,5 @@ Google Analytics is very specialized and offers many services for analytics. Bef
      5. Screens per session
      6. Exact number of views on each screen (total, not per session)
 
-3. Now that the basic functionality has been setup, we can move on to bigger and better things described below!<br/>
+3.  Now that the basic functionality has been setup, we can move on to bigger and better things described below!<br/>
     
