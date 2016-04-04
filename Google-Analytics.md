@@ -20,5 +20,11 @@ Now after all of the above steps are done, we focus on overriding some functions
 
 2. Next, in order to track all the significant analytics of the application. There is a certain amount of code that needs to be included in the source code of the application.
 
-    Code Usage And Analytics Capabilites:<br/>
-
+   Code Usage And Analytics Capabilites:<br/>
+   * Google Analytics can be used to track the following
+     1. Monthly/Daily active use
+     2. Session length/time in app # of sessions
+     3. Screens viewed/time on screens per session
+     4. Retention Rate — Over # of users
+     5. Key events that move user towards “ultimate” in-app action
+ 
