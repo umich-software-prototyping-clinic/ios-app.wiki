@@ -14,7 +14,7 @@ Google Analytics is very specialized and offers many services for analytics. Bef
 
 **USING GOOGLE ANALYTICS**
 
-1. First, put the starter code given in the tutorial in the appropriate function in AppDelegate.m. It would look something like this.
+1.  First, put the starter code given in the tutorial in the appropriate function in AppDelegate.m. It would look something like this.
 
 ![](http://i.imgur.com/abTgp5P.png)
 
