@@ -18,4 +18,4 @@ Now after all of the above steps are done, we focus on overriding some functions
 
 ![](http://i.imgur.com/abTgp5P.png)
 
-2. Next, 
+2. Next, in order to track all the significant analytics of the application. There is a certain amount of code that needs to be included in the source code of the application.
