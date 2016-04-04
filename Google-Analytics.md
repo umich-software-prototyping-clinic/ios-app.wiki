@@ -23,9 +23,9 @@ Now after all of the above steps are done, we focus on overriding some functions
    Code Usage And Analytics Capabilites:<br/>
    * Include the following started code on your Home Screen inside the viewDidLoad function
      
-     let tracker = GAI.sharedInstance().defaultTracker
-     let builder = GAIDictionaryBuilder.createScreenView()
-     tracker.set(kGAIScreenName, value: "Home Screen")
+     let tracker = GAI.sharedInstance().defaultTracker<br/>
+     let builder = GAIDictionaryBuilder.createScreenView()<br/>
+     tracker.set(kGAIScreenName, value: "Home Screen")<br/>
 
      Here is a screenshot to make things easier for you:
      ![](http://i.imgur.com/ILeIkgE.png)
