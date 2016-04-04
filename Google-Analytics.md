@@ -21,10 +21,21 @@ Now after all of the above steps are done, we focus on overriding some functions
 2. Next, in order to track all the significant analytics of the application. There is a certain amount of code that needs to be included in the source code of the application.
 
    Code Usage And Analytics Capabilites:<br/>
+   * Include the following started code on your Home Screen inside the viewDidLoad function
+     
+     let tracker = GAI.sharedInstance().defaultTracker
+     let builder = GAIDictionaryBuilder.createScreenView()
+     tracker.set(kGAIScreenName, value: "Home Screen")
+
+     Here is a screenshot to make things easier for you:
+     ![](http://i.imgur.com/ILeIkgE.png)
+
+
    * Google Analytics can be used to track the following
-     1. Monthly/Daily active use
-     2. Session length/time in app # of sessions
-     3. Screens viewed/time on screens per session
-     4. Retention Rate — Over # of users
-     5. Key events that move user towards “ultimate” in-app action
+     1. # of sessions
+     2. # of users
+     3. Active Users, organized hourly, daily, weekly, monthly (similar to retention rate)
+     4. Session duration
+     5. Screens per session
+     6. Exact number of views on each screen (total, not per session)
  
