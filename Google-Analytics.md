@@ -45,6 +45,8 @@ Google Analytics is very specialized and offers many services for analytics. Bef
    * Google Analytics Interface
      ![](http://i.imgur.com/dRkq6fS.png)
 
+     By looking at the picture above, you can get an idea of what the interface looks like. There will be more screenshots when I explain a lot more about the way some of the built-in features work.
+
 *   Now that the basic functionality has been setup, we can move on to bigger and better things described below!<br/>
     
     
