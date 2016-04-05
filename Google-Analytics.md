@@ -41,6 +41,9 @@ Google Analytics is very specialized and offers many services for analytics. Bef
      6. Exact number of views on each screen (total, not per session)
 
    All the above functionalities are very easy to notice and understand just by using the Google Analytics interface.
+      
+   * Google Analytics Interface
+     ![](http://i.imgur.com/dRkq6fS.png)
 
 *   Now that the basic functionality has been setup, we can move on to bigger and better things described below!<br/>
     
