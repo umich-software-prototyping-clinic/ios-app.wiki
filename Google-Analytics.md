@@ -45,6 +45,7 @@ Google Analytics is very specialized and offers many services for analytics. Bef
 
      By looking at the picture above, you can get an idea of what the interface looks like. There will be more screenshots when I explain a lot more about the way some of the built-in features work.
 
-*   Now that the basic functionality has been setup, we can move on to bigger and better things described below!<br/>
+*   Now that the basic functionality has been setup, this is an explanation of how some of the code would work and how to use it to track some important information:
+    1. Sessions are an important part of the 
     
     
