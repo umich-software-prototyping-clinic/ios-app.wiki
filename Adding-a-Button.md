@@ -72,7 +72,7 @@ Try exploring the <a href="http://getbootstrap.com/css/" target="_blank">Bootstr
 
 ###Change the button text
 You'll just need to change the text in the parameter for the "setTitle" member function of the button that you have created.
-There are stackoverflow posts you can follow if you need help.  
+This [this stackoverflow post](http://stackoverflow.com/questions/26326296/changing-text-of-uibutton-programatically-swift) can help you if you are stuck.  
 ![](http://i.imgur.com/fJbdWwZ.png)  
 Once you have changed the text, you can verify your code with our sample solution:  
 
