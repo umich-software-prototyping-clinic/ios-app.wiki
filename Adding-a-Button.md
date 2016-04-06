@@ -72,15 +72,15 @@ Try exploring the <a href="http://getbootstrap.com/css/" target="_blank">Bootstr
 
 ###Change the button text
 You'll just need to change the text in the parameter for the "setTitle" member function of the button that you have created.
-This [this stackoverflow post](http://stackoverflow.com/questions/26326296/changing-text-of-uibutton-programatically-swift) can help you if you are stuck.  
+[This stackoverflow post](http://stackoverflow.com/questions/26326296/changing-text-of-uibutton-programatically-swift) can help you if you are stuck.  
 ![](http://i.imgur.com/fJbdWwZ.png)  
 Once you have changed the text, you can verify your code with our sample solution:  
 
 
 ###Change the button color
-For this you'll need to search through the bootstrap libraries for [button styles](http://getbootstrap.com/css/#buttons-options). You can also change the size and other properties. 
+For this you'll need to look through the button class member variables and find the "backgroundColor" member variable. You will then need to use the appropriate UIColor class member function for the specific color you use and call it, which will then return a color that you will set backgroundColor equal to. [This stackoverflow post](http://stackoverflow.com/questions/24427284/change-button-background-color-using-swift-language) can help you if you are stuck.
 
-![](https://i.imgur.com/WJ3Z52O.png)
+![](http://i.imgur.com/FYqCeHs.png)
 
 
 ###A selector that changes the styling
