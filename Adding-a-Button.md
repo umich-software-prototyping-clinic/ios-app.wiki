@@ -82,13 +82,9 @@ For this you'll need to look through the button class member variables and find 
 ![](http://i.imgur.com/FYqCeHs.png)
 
 
-###A selector that changes the styling
-This requires two pieces: radio buttons and the style changing. The radio buttons are a [basic HTML input element](http://www.w3schools.com/html/html_form_input_types.asp). We will use angular bindings to code the logic behind changing the style. The [ng-class directive](https://docs.angularjs.org/api/ng/directive/ngClass) will be useful for the second part. The styles used here are classes built into bootstrap. To get toggling working properly, [this stackoverflow answer](http://stackoverflow.com/questions/21945317/how-to-add-checked-class-to-a-radio-button-in-angularjs) should help you get  started.
+###A Add a Radio Button
+In order to add a radio button you will need to add radioButton.swift and radioButtonsControllers.swift from [this Github link](https://github.com/shamasshahid/SSRadioButtonsController). Then you can add two buttons normally and assign them to SSRadioButtonsController as arguments. You also need to implement the function didSelectButton in order to make the radio buttons function correctly. Please use the following [link](http://stackoverflow.com/questions/29117759/how-to-create-radio-buttons-and-checkbox-in-swift-ios) for more guidance:
 
-**Normal**
-![](http://i.imgur.com/9rxspV0.png)
-
-**Error**
-![](http://i.imgur.com/O1YQGRb.png)
+![](http://imgur.com/wHOPOCG)
 
 Go to step 6 in the [setup guide](https://github.com/umich-software-prototyping-clinic/ios-app/wiki)
