@@ -50,5 +50,9 @@ Google Analytics is very specialized and offers many services for analytics. Bef
     2. Put the same above code in the logout button function and name it something appropriate so that when the Parse sign-up and login page are visible, they are all under the same screen name.
     3. Another idea to explore is that associated with triggers. Just like in parse triggers can be put in each of the functions associated with each of the buttons like logout,login,sign-up etc to track how many times they have been clicked. Find the starter code [here](https://developers.google.com/analytics/devguides/collection/ios/v3/events#overview)
        
-    
+*   After all the above coding is done, go to the interface, click on Real time on the side bar and select the overview option and you can clearly see all the tracking in Real Time right there!
+
+**NOTE**: One of the biggest advantage of using google analytics is the fact that tracking only takes place when the screen is loaded, or in general, a particular instance is loaded. 
+
+Good job! You are now done with tracking analytics for your application.
     
