@@ -1,4 +1,4 @@
-# # Host a Parse API with [back4app](https://www.back4app.com/)
+# Host a Parse API with [back4app](https://www.back4app.com/)
 
 1. **Sign up** for an account on back4app
 2. In the apps tab, press **Build new Parse app** and enter an app name. You can change the app name later if you need to.
