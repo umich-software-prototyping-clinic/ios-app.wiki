@@ -43,10 +43,12 @@ Google Analytics is very specialized and offers many services for analytics. Bef
    * Google Analytics Interface
      ![](http://i.imgur.com/dRkq6fS.png)
 
-     By looking at the picture above, you can get an idea of what the interface looks like. There will be more screenshots when I explain a lot more about the way some of the built-in features work.
+     By looking at the picture above, you can get an idea of what the interface looks like. Please learn more about some of the built-in features [here](https://github.com/umich-software-prototyping-clinic/web-app/wiki/Using-Google-Analytics)
 
 *   Now that the basic functionality has been setup, this is an explanation of how some of the code would work and how to use it to track some important information (this is just an example):
-    1. In the current application, put the code provided above in each of the pages and change the name of the pages appropriately.
+    1. In the current application, put the code provided above in each of the pages and change the name of the pages appropriately. This should be able to give you session tracking on each of the pages.
+    2. Put the same above code in the logout button function and name it something appropriate so that when the Parse sign-up and login page are visible, they are all under the same screen name.
+    3. Another idea to explore is that associated with triggers. Just like in parse triggers can be put in each of the functions associated with each of the buttons like logout,login,sign-up etc to track how many times they have been clicked. Find the starter code [here](https://developers.google.com/analytics/devguides/collection/ios/v3/events#overview)
        
     
     
