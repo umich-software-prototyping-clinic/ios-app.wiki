@@ -60,8 +60,8 @@ override func viewDidLoad() {
     }
 ```
 
-**You have now created a button. Here is a picture of the alert that should pop up when the button is clicked:**
-![] (http://i.imgur.com/kb4fY5A.png) 
+**You have now created a button. Here is a picture of the alert that should pop up when the button is clicked:**  
+![] (http://i.imgur.com/kb4fY5A.png)   
 
 ## You have successfully added a button to you application! Nice job!
 
