@@ -72,9 +72,10 @@ Try exploring the <a href="http://getbootstrap.com/css/" target="_blank">Bootstr
 
 ###Change the button text
 You'll just need to change the text in the parameter for the "setTitle" member function of the button that you have created.
-There are stackoverflow posts you can follow if you need help. 
-![](http://i.imgur.com/fJbdWwZ.png)
-Once you have changed the text, you can verify your code with our sample solution:
+There are stackoverflow posts you can follow if you need help.  
+![](http://i.imgur.com/fJbdWwZ.png)  
+Once you have changed the text, you can verify your code with our sample solution:  
+
 
 ###Change the button color
 For this you'll need to search through the bootstrap libraries for [button styles](http://getbootstrap.com/css/#buttons-options). You can also change the size and other properties. 
