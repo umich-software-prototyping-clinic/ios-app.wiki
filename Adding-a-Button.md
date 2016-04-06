@@ -85,6 +85,6 @@ For this you'll need to look through the button class member variables and find 
 ###A Add a Radio Button
 In order to add a radio button you will need to add radioButton.swift and radioButtonsControllers.swift from [this Github link](https://github.com/shamasshahid/SSRadioButtonsController). Then you can add two buttons normally and assign them to SSRadioButtonsController as arguments. You also need to implement the function didSelectButton in order to make the radio buttons function correctly. Please use the following [link](http://stackoverflow.com/questions/29117759/how-to-create-radio-buttons-and-checkbox-in-swift-ios) for more guidance:
 
-![](http://imgur.com/wHOPOCG)
+![](http://i.imgur.com/wHOPOCG.png)
 
 Go to step 6 in the [setup guide](https://github.com/umich-software-prototyping-clinic/ios-app/wiki)
