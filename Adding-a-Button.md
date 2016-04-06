@@ -67,8 +67,7 @@ override func viewDidLoad() {
 
 
 # Try it yourself!
-Try exploring the <a href="http://getbootstrap.com/css/" target="_blank">Bootstrap component library</a> and see what else you can add. This component library contains many other elements that you can easily tie together to create your web app. We've included some example exercises below with answers in the file advanced.txt that comes with the app.
-
+Try exploring the <a href="https://developer.apple.com/library/ios/documentation/UIKit/Reference/UIButton_Class/">Swift Button Documentation</a> and see what else you can add.  
 
 ###Change the button text
 You'll just need to change the text in the parameter for the "setTitle" member function of the button that you have created.
