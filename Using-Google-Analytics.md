@@ -69,5 +69,6 @@ Google Analytics is very specialized and offers many services for analytics. Bef
 
        ![](http://i.imgur.com/O14JF7v.png)
 
+      All the orange areas show that the user has not been tracked when the session was activated during that time or that there was no user login.
 Good job! You are now done with tracking analytics for your application.
     
