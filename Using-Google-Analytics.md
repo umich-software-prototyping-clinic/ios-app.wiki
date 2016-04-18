@@ -70,5 +70,8 @@ Google Analytics is very specialized and offers many services for analytics. Bef
        ![](http://i.imgur.com/O14JF7v.png)
 
       All the orange areas show that the user has not been tracked when the session was activated during that time or that there was no user login.
+
+      The assigned and unassigned areas mean that the user has logged in and it shows the number of users that have logged in in a certain period of time and the unassigned shows the times the user has not logged in and is browsing the application, respectively. So assigned essentially shows the number of unique active users over a certain which is also justified in the Pi chart. In this example, there was only one user at the time the tracking took place. Hence, there is only 1 assigned user, which is pvsingh.
+
 Good job! You are now done with tracking analytics for your application.
     
