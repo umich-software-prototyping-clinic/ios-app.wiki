@@ -54,7 +54,13 @@ Google Analytics is very specialized and offers many services for analytics. Bef
 
 **NOTE**: One of the biggest advantage of using google analytics is the fact that tracking only takes place when the screen is loaded, or in general, a particular instance is loaded. 
 
+*   Next, let us take a look at Google Analytics User Tracking
+    Since users need their privacy about how long they are in an application and what screens they are viewing, google does not let us get information about specific users, but identifies each user with a unique ID to be a unique user.
+    1. First go to [this link](https://support.google.com/analytics/answer/3123666) and set up the user ID page to make sure that user ID tracking can indeed be done and the functionality can be used.
+    2. Now, paste the following code in your login area this way:
+       ![](http://i.imgur.com/YzLKrS4.png)
 
+    3. Next, 
 
 Good job! You are now done with tracking analytics for your application.
     
