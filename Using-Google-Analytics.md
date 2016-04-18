@@ -59,7 +59,11 @@ Google Analytics is very specialized and offers many services for analytics. Bef
     1. First go to [this link](https://support.google.com/analytics/answer/3123666) and set up the user ID page to make sure that user ID tracking can indeed be done and the functionality can be used.
     2. Now, paste the following code in your login area this way:
        ![](http://i.imgur.com/YzLKrS4.png)
+       
+       This code just sets the current user ID to the PFUser.current()?.username (which is the username you get from Parse) and sending the tracking information to Google Analytics. Here is a screenshot as proof that the uid is actually being sent:
 
+      ![](http://i.imgur.com/L81Lky9.png)
+       
     3. Next, 
 
 Good job! You are now done with tracking analytics for your application.
