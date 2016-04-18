@@ -64,7 +64,10 @@ Google Analytics is very specialized and offers many services for analytics. Bef
 
       ![](http://i.imgur.com/L81Lky9.png)
        
-    3. Next, 
+      Note that &uid - pvsingh is the id being sent to Google Analytics which it recognizes as a unique user ID.
+    3. Next, go to Google Analytics and view unique user analytics (this cannot be done in real time due to security issues again). Here is a screenshot on how it can be done:
+
+       ![](http://i.imgur.com/O14JF7v.png)
 
 Good job! You are now done with tracking analytics for your application.
     
