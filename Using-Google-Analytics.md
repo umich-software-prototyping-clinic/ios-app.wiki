@@ -54,5 +54,7 @@ Google Analytics is very specialized and offers many services for analytics. Bef
 
 **NOTE**: One of the biggest advantage of using google analytics is the fact that tracking only takes place when the screen is loaded, or in general, a particular instance is loaded. 
 
+
+
 Good job! You are now done with tracking analytics for your application.
     
